@@ -124,7 +124,7 @@ Un **estadístico** es un valor numérico calculado a partir de los datos de la 
 El **muestreo** es el proceso sistemático mediante el cual se seleccionan los elementos que conformarán la muestra.
 
 | Tipo de muestreo | Descripción |
-|:----------------------------------------|:-----------------------------|
+|:---|:---|
 | **Aleatorio simple** | Cada elemento tiene la misma probabilidad de ser seleccionado |
 | **Estratificado** | La población se divide en subgrupos y se muestrea en cada uno |
 | **Por conglomerados** | Se seleccionan grupos y luego individuos dentro de ellos |
@@ -173,7 +173,7 @@ Principales fuentes de sesgo:
 ## Resumen de Conceptos
 
 | Concepto                | Definición breve                           | Símbolo |
-|:-------------------|:---------------------------------|:----------------:|
+|:------------------------|:-------------------------------------------|:-------:|
 | Estadística descriptiva | Resume y presenta datos observados         |    —    |
 | Estadística inferencial | Generaliza de la muestra a la población    |    —    |
 | Población               | Conjunto total de elementos de interés     |    N    |

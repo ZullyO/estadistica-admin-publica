@@ -401,3 +401,12 @@ hr {
   h1 { font-size: 1.55rem; }
   h2 { font-size: 1.15rem; }
 }
+/* ── Logo en portada hero ───────────────────────────────── */
+.portada-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,.35));
+}

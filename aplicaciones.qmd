@@ -18,7 +18,7 @@ La estadística convierte los datos en **conocimiento accionable** para el Estad
 Los **indicadores de gestión** miden el grado de cumplimiento de metas, la eficiencia en el uso de recursos y la calidad de los servicios prestados.
 
 | Tipo | ¿Qué mide? | Ejemplo |
-|:-----------------|:------------------------------|:----------------------|
+|:---|:---|:---|
 | **Eficacia** | Grado de cumplimiento de la meta | (Trámites resueltos / Trámites recibidos) × 100 |
 | **Eficiencia** | Relación entre resultados y recursos | Costo por beneficiario atendido |
 | **Efectividad** | Impacto real en la población | Reducción de la tasa de desnutrición (%) |
@@ -45,7 +45,7 @@ Los **indicadores de gestión** miden el grado de cumplimiento de metas, la efic
 Permite medir si una política logra sus objetivos, a qué costo y qué efectos genera.
 
 | Método | Descripción | Cuándo se usa |
-|:-----------------|:------------------------|:----------------------------|
+|:---|:---|:---|
 | **Diferencias en diferencias** | Compara cambios entre grupo tratado y control | Cuando hay datos antes y después |
 | **Regresión discontinua** | Aprovecha un umbral de elegibilidad | Programas con criterio de corte |
 | **Emparejamiento (PSM)** | Construye un grupo control comparable | Sin asignación aleatoria |
@@ -171,7 +171,7 @@ Permite medir si una política logra sus objetivos, a qué costo y qué efectos 
 ## Conclusión
 
 | Área | Herramienta Estadística | Entidad Referente |
-|:--------------|:--------------------------------|:----------------------:|
+|:---|:---|:--:|
 | Indicadores de gestión | Estadística descriptiva, índices | Función Pública |
 | Evaluación de políticas | Inferencia, modelos causales | DNP |
 | Análisis de pobreza | IPM, Gini, tasas | DANE |

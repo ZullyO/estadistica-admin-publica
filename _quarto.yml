@@ -3,9 +3,11 @@ project:
   output-dir: docs
 
 website:
-  title: "Fundamentos de Estadística en la Administración Pública"
+  title: "Estadística · Adm. Pública"
   navbar:
     background: primary
+    logo: esap-logo.jpeg
+    logo-alt: "Logo ESAP"
     left:
       - href: index.qmd
         text: "🏠 Inicio"

@@ -145,7 +145,7 @@ El auge de la computación, el internet y la inteligencia artificial transformó
 ## Línea de Tiempo de la Estadística
 
 | Período | Año / Años | Personaje / Evento | Aporte Principal |
-|:---------------|:--------------:|:---------------------|:------------------|
+|:---|:--:|:---|:---|
 | Antigüedad | 3000 a.C. | Civilizaciones del Nilo y Mesopotamia | Primeros censos y registros tributarios |
 | Antigüedad | 2000 a.C. | Dinastía Zhou (China) | Registros sistemáticos de población |
 | Antigüedad | Siglos I–IV | Imperio Romano | Census Romanus: padrón tributario y militar |

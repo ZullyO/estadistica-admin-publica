@@ -48,7 +48,7 @@ Expresan **cantidades numéricas** y admiten operaciones aritméticas:
 ### Escalas de Medición
 
 | Escala | Propiedades | Ejemplo en Administración Pública |
-|:---------------|:---------------|:----------------------------------------|
+|:---|:---|:---|
 | **Nominal** | Categorías sin orden ni distancia | Tipo de entidad pública |
 | **Ordinal** | Categorías con orden, sin distancia definida | Rango del funcionario |
 | **Intervalo** | Distancias iguales, sin cero absoluto | Temperatura en la oficina |
@@ -59,7 +59,7 @@ Expresan **cantidades numéricas** y admiten operaciones aritméticas:
 ## Tabla de Variables Estadísticas
 
 | Variable | Tipo | Naturaleza | Escala de Medición | Ejemplo en Administración Pública | Justificación |
-|:----------|:---------:|:---------:|:---------:|:-----------------|:----------|
+|:---|:--:|:--:|:--:|:---|:---|
 | Género del funcionario | Cualitativa | Nominal | Nominal | Distribución por sexo en la planta de personal de una gobernación | Las categorías no tienen orden lógico entre sí |
 | Tipo de contrato | Cualitativa | Nominal | Nominal | Vinculación laboral: planta, provisional, contratista | Categorías sin jerarquía natural |
 | Región geográfica | Cualitativa | Nominal | Nominal | Municipio receptor de transferencias del SGP | Identifica categorías sin orden intrínseco |
