@@ -1,0 +1,184 @@
+---
+title: "Aplicaciones de la Estadística en la Administración Pública"
+subtitle: "Indicadores, políticas públicas y análisis social"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+# Aplicaciones de la Estadística en la Administración Pública
+
+La estadística convierte los datos en **conocimiento accionable** para el Estado, permitiendo pasar de decisiones intuitivas a decisiones basadas en evidencia.
+
+------------------------------------------------------------------------
+
+## 1. Indicadores de Gestión
+
+Los **indicadores de gestión** miden el grado de cumplimiento de metas, la eficiencia en el uso de recursos y la calidad de los servicios prestados.
+
+| Tipo | ¿Qué mide? | Ejemplo |
+|:-----------------|:------------------------------|:----------------------|
+| **Eficacia** | Grado de cumplimiento de la meta | (Trámites resueltos / Trámites recibidos) × 100 |
+| **Eficiencia** | Relación entre resultados y recursos | Costo por beneficiario atendido |
+| **Efectividad** | Impacto real en la población | Reducción de la tasa de desnutrición (%) |
+| **Cobertura** | Proporción de la población atendida | (Beneficiarios / Población objetivo) × 100 |
+| **Calidad** | Satisfacción o cumplimiento de estándares | Puntaje promedio en encuestas |
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo — Alcaldía de Bogotá:</strong><br>
+    La Secretaría de Movilidad monitorea mensualmente el
+    <strong>tiempo promedio de respuesta</strong> ante accidentes de tránsito (meta: menos
+    de 10 minutos) y el <strong>porcentaje de trámites</strong> resueltos en menos de 5
+    días hábiles (meta: 90%). Con estos datos identifica las localidades con mayor rezago
+    y reasigna recursos basándose en evidencia.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## 2. Evaluación de Políticas Públicas
+
+Permite medir si una política logra sus objetivos, a qué costo y qué efectos genera.
+
+| Método | Descripción | Cuándo se usa |
+|:-----------------|:------------------------|:----------------------------|
+| **Diferencias en diferencias** | Compara cambios entre grupo tratado y control | Cuando hay datos antes y después |
+| **Regresión discontinua** | Aprovecha un umbral de elegibilidad | Programas con criterio de corte |
+| **Emparejamiento (PSM)** | Construye un grupo control comparable | Sin asignación aleatoria |
+| **Variables instrumentales** | Aísla el efecto causal | Cuando hay selección no aleatoria |
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo — Programa Familias en Acción (Colombia):</strong><br>
+    Investigadores del DNP evaluaron el impacto usando
+    <strong>diferencias en diferencias</strong>. El programa redujo en
+    <strong>5 puntos porcentuales</strong> la tasa de deserción escolar en zonas rurales
+    y aumentó en <strong>7%</strong> el consumo calórico infantil.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## 3. Análisis de Pobreza y Desigualdad
+
+```{=html}
+<div class="concepto-card">
+  <strong>📊 Tasa de Pobreza Monetaria</strong>
+  Porcentaje de personas cuyos ingresos son inferiores a la línea de pobreza.<br><br>
+  <em>Fórmula:</em> (Personas con ingreso &lt; línea de pobreza / Total personas) × 100<br>
+  <strong>Colombia 2024:</strong> 33,0% — aproximadamente 16,6 millones de personas.
+</div>
+
+<div class="concepto-card">
+  <strong>📊 Índice de Pobreza Multidimensional (IPM)</strong>
+  Mide la pobreza considerando 15 privaciones en 5 dimensiones: educación, niñez, trabajo,
+  salud y servicios públicos.<br>
+  <strong>Colombia 2024:</strong> 16,5% de pobreza multidimensional.
+</div>
+
+<div class="concepto-card">
+  <strong>📊 Coeficiente de Gini</strong>
+  Mide la desigualdad en la distribución del ingreso. Varía entre 0 (igualdad perfecta)
+  y 1 (desigualdad máxima).<br>
+  <strong>Colombia 2024:</strong> Gini = 0,554 — uno de los más altos de América Latina.
+</div>
+```
+
+------------------------------------------------------------------------
+
+## 4. Cobertura en Salud
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo — Programa de Vacunación (Colombia):</strong><br>
+    El Ministerio de Salud analiza la cobertura por municipio para cada biológico.
+    Los municipios con coberturas inferiores al 80% activan brigadas extramurales y
+    reciben asignación prioritaria de vacunas.
+  </div>
+</div>
+```
+
+| Municipio   | Cobertura BCG | Cobertura DPT (3 dosis) | Alerta |
+|:------------|:-------------:|:-----------------------:|:------:|
+| Bogotá D.C. |     95,2%     |          91,8%          |   🟢   |
+| Quibdó      |     72,4%     |          68,1%          |   🔴   |
+| Mitú        |     61,3%     |          58,7%          |   🔴   |
+| Medellín    |     93,7%     |          90,2%          |   🟢   |
+
+------------------------------------------------------------------------
+
+## 5. Cobertura en Educación
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo — Sistema de Matrícula (SIMAT):</strong><br>
+    El Ministerio de Educación analiza la <strong>tasa de cobertura bruta</strong>,
+    la <strong>tasa de deserción escolar</strong> por municipio y zona, el
+    <strong>promedio de alumnos por docente</strong> y los resultados de las
+    <strong>Pruebas Saber</strong>.<br><br>
+    <strong>Hallazgo 2024:</strong> la tasa de deserción en zonas rurales (4,8%) triplica
+    la urbana (1,6%), justificando el programa de Escuela Nueva.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## 6. Presupuesto Público
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Indicadores clave — Ministerio de Hacienda:</strong><br>
+    - <strong>Porcentaje de ejecución presupuestal:</strong>
+      (Recursos ejecutados / Apropiación vigente) × 100<br>
+    - <strong>Análisis de varianza:</strong> comparación entre presupuesto planeado
+      vs. ejecutado por entidad<br>
+    - <strong>Series de tiempo:</strong> evolución del déficit fiscal como % del PIB<br><br>
+    Un municipio con ejecución inferior al 70% al cierre del año fiscal enfrenta
+    posibles medidas de control fiscal por parte de la Contraloría.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## 7. Seguridad Ciudadana
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo — Observatorio del Crimen (Bogotá):</strong><br>
+    La Secretaría de Seguridad utiliza análisis estadístico-geoespacial para calcular
+    <strong>tasas de homicidio</strong> por localidad, crear <strong>mapas de calor</strong>
+    por cuadrante policial, analizar <strong>patrones horarios</strong> y generar
+    <strong>modelos predictivos</strong> que transforman la seguridad de un enfoque
+    reactivo a uno preventivo y focalizado.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Conclusión
+
+| Área | Herramienta Estadística | Entidad Referente |
+|:--------------|:--------------------------------|:----------------------:|
+| Indicadores de gestión | Estadística descriptiva, índices | Función Pública |
+| Evaluación de políticas | Inferencia, modelos causales | DNP |
+| Análisis de pobreza | IPM, Gini, tasas | DANE |
+| Salud pública | Tasas de cobertura, mapas | Min. Salud |
+| Educación | Tasas de deserción, distribuciones | Min. Educación |
+| Presupuesto | Series de tiempo, varianza | Min. Hacienda |
+| Seguridad | Análisis espacial, series | Policía Nacional |
+
+> *"Sin datos, solo eres otra persona con una opinión."*\
+> — W. Edwards Deming

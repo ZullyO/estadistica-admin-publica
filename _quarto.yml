@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Fundamentos de Estadística en la Administración Pública"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: "🏠 Inicio"
+      - href: historia.qmd
+        text: "📜 Historia"
+      - href: conceptos.qmd
+        text: "📚 Conceptos Fundamentales"
+      - href: variables.qmd
+        text: "📊 Variables Estadísticas"
+      - href: aplicaciones.qmd
+        text: "🏛️ Aplicaciones"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-title: "Contenido"
+    code-fold: true
+    smooth-scroll: true
+    css: styles.css
+    lang: es

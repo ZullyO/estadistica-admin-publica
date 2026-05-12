@@ -1,0 +1,60 @@
+---
+title: "Fundamentos de Estadística en la Administración Pública"
+format:
+  html:
+    toc: false
+---
+
+```{=html}
+<div class="portada-hero">
+  <h1>Fundamentos de Estadística en la Administración Pública</h1>
+  <div class="subtitulo">Taller 1 · Construcción de un Sitio Web en Quarto</div>
+  <div class="portada-meta">
+    <strong>Estudiante:</strong> Zully<br>
+    <strong>Asignatura:</strong> Estadística<br>
+    <strong>Nivel:</strong> Pregrado<br>
+    <strong>Docente:</strong> Dagoberto Salgado Horta<br>
+    <strong>Fecha de entrega:</strong> 3 de mayo de 2026
+  </div>
+</div>
+```
+
+## Bienvenida
+
+Este sitio web presenta los **fundamentos de la estadística** contextualizados en la **administración pública**, desarrollado como producto del Taller 1 de la asignatura Estadística.
+
+La estadística es una herramienta indispensable para los administradores públicos: permite tomar **decisiones basadas en evidencia**, evaluar políticas públicas, medir la eficiencia institucional y comprender los fenómenos sociales que el Estado debe atender.
+
+## Estructura del Sitio
+
+Navega por las cuatro secciones principales haciendo clic en las tarjetas o usando la barra de navegación superior:
+
+```{=html}
+<div class="nav-cards">
+  <a href="historia.html" class="nav-card">
+    <span class="icon">📜</span>
+    <strong>Historia de la Estadística</strong>
+    <span>Origen, evolución y línea de tiempo</span>
+  </a>
+  <a href="conceptos.html" class="nav-card">
+    <span class="icon">📚</span>
+    <strong>Conceptos Fundamentales</strong>
+    <span>Definiciones con ejemplos en gestión pública</span>
+  </a>
+  <a href="variables.html" class="nav-card">
+    <span class="icon">📊</span>
+    <strong>Variables Estadísticas</strong>
+    <span>Clasificación, escalas y tabla completa</span>
+  </a>
+  <a href="aplicaciones.html" class="nav-card">
+    <span class="icon">🏛️</span>
+    <strong>Aplicaciones Prácticas</strong>
+    <span>Indicadores, políticas y análisis social</span>
+  </a>
+</div>
+```
+
+------------------------------------------------------------------------
+
+> *"La estadística es la gramática de la ciencia."*\
+> — Karl Pearson

@@ -1,0 +1,176 @@
+---
+title: "Historia de la Estadística"
+subtitle: "Evolución histórica y su importancia en la Administración Pública"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+# Historia de la Estadística
+
+La estadística es una disciplina milenaria que ha evolucionado de simples registros administrativos hasta convertirse en una ciencia rigurosa, fundamental para la toma de decisiones basadas en evidencia en todos los ámbitos del Estado moderno.
+
+------------------------------------------------------------------------
+
+## Origen de la Estadística
+
+La palabra *estadística* proviene del latín **statisticum collegium** (consejo de Estado) y del italiano **statista** (persona versada en los asuntos del Estado). Su origen mismo revela el vínculo histórico con la administración pública.
+
+Los primeros registros estadísticos surgieron de necesidades prácticas del gobierno:
+
+```{=html}
+<div class="concepto-card">
+  <strong>🏺 Egipto (3000 a.C.)</strong>
+  Se realizaron censos de población, tierras cultivables y ganado con fines tributarios y
+  para planificar la construcción de grandes obras públicas como las pirámides y los sistemas
+  de irrigación del Nilo.
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong> Equivale a los censos agropecuarios
+    actuales del DANE para diseñar políticas de seguridad alimentaria.
+  </div>
+</div>
+
+<div class="concepto-card">
+  <strong>🐉 China Antigua (2000 a.C.)</strong>
+  La dinastía Zhou mantenía registros sistemáticos de población, recursos agrícolas y
+  producción económica para planificar el abastecimiento del Estado y la defensa militar.
+</div>
+
+<div class="concepto-card">
+  <strong>🏛️ Imperio Romano (siglos I a.C. – IV d.C.)</strong>
+  El <em>census romanus</em> era un registro exhaustivo de ciudadanos, propiedades y capacidad
+  tributaria. Se realizaba cada cinco años por los censores para actualizar los padrones
+  fiscales y militares.
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong> Similar al Registro Único de
+    Beneficiarios (SISBEN) en Colombia.
+  </div>
+</div>
+
+<div class="concepto-card">
+  <strong>🪢 Imperio Inca (siglos XIII – XVI)</strong>
+  Los incas usaban los <em>quipus</em> — sistemas de cuerdas y nudos de distintos colores y
+  posiciones — como sofisticados instrumentos de registro estadístico. Almacenaban datos
+  sobre población, tributos, producción agrícola y contingentes militares.
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Evolución Histórica
+
+### Edad Moderna (siglos XVII – XVIII)
+
+```{=html}
+<div class="concepto-card">
+  <strong>John Graunt (1620–1674)</strong>
+  Considerado el padre de la estadística moderna, publicó en 1662 las <em>Natural and
+  Political Observations on the Bills of Mortality</em>, el primer análisis sistemático de
+  datos de mortalidad en Londres. Identificó patrones en nacimientos y defunciones, sentando
+  las bases de la demografía estadística.
+</div>
+
+<div class="concepto-card">
+  <strong>Gottfried Achenwall (1719–1772)</strong>
+  Académico alemán que en 1749 introdujo formalmente el término <strong>"Statistik"</strong>
+  para referirse al conjunto de datos del Estado. Consolidó la estadística como disciplina
+  universitaria.
+</div>
+
+<div class="concepto-card">
+  <strong>Pierre-Simon Laplace (1749–1827) y Carl Friedrich Gauss (1777–1855)</strong>
+  Desarrollaron la <strong>teoría de probabilidades</strong> y la
+  <strong>distribución normal (campana de Gauss)</strong>, herramientas que transformaron
+  la estadística en una ciencia matemática formal aplicable a la medición de errores y
+  fenómenos naturales.
+</div>
+```
+
+### Estadística Social (siglo XIX)
+
+```{=html}
+<div class="concepto-card">
+  <strong>Adolphe Quetelet (1796–1874)</strong>
+  Astrónomo y matemático belga que aplicó la estadística al estudio de los fenómenos
+  sociales, acuñando el concepto de <em>l'homme moyen</em> (el hombre promedio). Sus obras
+  sobre estadística moral y social demostraron que los comportamientos colectivos siguen
+  patrones regulares medibles.
+  <div class="ejemplo">
+    📌 Su trabajo influyó directamente en el diseño de encuestas de hogares y estudios
+    de condiciones de vida usados hoy por entidades como el DANE.
+  </div>
+</div>
+
+<div class="concepto-card">
+  <strong>Florence Nightingale (1820–1910)</strong>
+  Pionera en el uso de estadísticas visuales (diagramas de área polar) para convencer al
+  gobierno británico de reformar las condiciones sanitarias del ejército. Demostró que la
+  mayoría de las muertes en la Guerra de Crimea eran prevenibles — una aplicación directa
+  de la estadística a la política pública de salud.
+</div>
+```
+
+### Estadística Inferencial (siglo XX)
+
+```{=html}
+<div class="concepto-card">
+  <strong>Karl Pearson (1857–1936)</strong>
+  Fundó la estadística matemática moderna: desarrolló el coeficiente de correlación, la
+  prueba chi-cuadrado y el concepto de distribución de frecuencias, cimientos del análisis
+  estadístico contemporáneo.
+</div>
+
+<div class="concepto-card">
+  <strong>Ronald Fisher (1890–1962)</strong>
+  Introdujo el análisis de varianza (ANOVA), el diseño experimental y el concepto de
+  significancia estadística (valor p). Su obra <em>Statistical Methods for Research
+  Workers</em> (1925) es uno de los textos más influyentes de la ciencia.
+</div>
+
+<div class="concepto-card">
+  <strong>Jerzy Neyman y Egon Pearson (1930s)</strong>
+  Formalizaron la <strong>teoría de prueba de hipótesis</strong> y los
+  <strong>intervalos de confianza</strong>, dotando a la estadística de un marco inferencial
+  riguroso para extrapolar conclusiones de muestras a poblaciones.
+</div>
+```
+
+### Era Digital y Big Data (siglo XXI)
+
+El auge de la computación, el internet y la inteligencia artificial transformó la estadística en la columna vertebral del **análisis de datos masivos**. Gobiernos y organismos internacionales utilizan *machine learning*, modelos predictivos y visualización interactiva para gestionar millones de registros en tiempo real.
+
+------------------------------------------------------------------------
+
+## Línea de Tiempo de la Estadística
+
+| Período | Año / Años | Personaje / Evento | Aporte Principal |
+|:---------------|:--------------:|:---------------------|:------------------|
+| Antigüedad | 3000 a.C. | Civilizaciones del Nilo y Mesopotamia | Primeros censos y registros tributarios |
+| Antigüedad | 2000 a.C. | Dinastía Zhou (China) | Registros sistemáticos de población |
+| Antigüedad | Siglos I–IV | Imperio Romano | Census Romanus: padrón tributario y militar |
+| Edad Media | Siglos XIII–XVI | Imperio Inca | Quipus como sistema de registro estadístico |
+| Edad Moderna | 1662 | John Graunt | Primer tratado estadístico moderno |
+| Siglo XVIII | 1749 | Gottfried Achenwall | Formalización del término "Statistik" |
+| Siglo XVIII–XIX | 1780–1820 | Laplace y Gauss | Teoría de probabilidades y distribución normal |
+| Siglo XIX | 1835 | Adolphe Quetelet | Estadística aplicada a fenómenos sociales |
+| Siglo XIX | 1858 | Florence Nightingale | Visualización estadística para políticas de salud |
+| Siglo XX | 1900–1930 | Karl Pearson | Correlación, chi-cuadrado, estadística matemática |
+| Siglo XX | 1925–1935 | Ronald Fisher | ANOVA, significancia estadística, diseño experimental |
+| Siglo XX | 1930–1940 | Neyman y E. Pearson | Pruebas de hipótesis e intervalos de confianza |
+| Siglo XXI | 2000–hoy | Big Data e Inteligencia Artificial | Análisis masivo de datos, modelos predictivos |
+
+------------------------------------------------------------------------
+
+## Importancia en la Actualidad
+
+En la **Administración Pública contemporánea**, la estadística es indispensable para:
+
+- **Evaluar políticas públicas**: medir si los programas sociales logran sus objetivos.
+- **Medir indicadores de gestión**: eficiencia del gasto, tiempos de atención, cobertura.
+- **Analizar pobreza y desigualdad**: índice de Gini, IPM, tasa de pobreza por región.
+- **Planificación estratégica**: proyecciones demográficas, demanda de servicios públicos.
+- **Rendición de cuentas**: transparencia basada en datos verificables ante la ciudadanía.
+- **Toma de decisiones**: sustituir la intuición por evidencia rigurosa y replicable.
+
+> *"Un Estado sin estadísticas es como un navegante sin brújula: puede moverse, pero no sabe a dónde va ni si está llegando."*

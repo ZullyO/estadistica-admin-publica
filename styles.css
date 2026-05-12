@@ -1,0 +1,403 @@
+/* ============================================================
+   FUNDAMENTOS DE ESTADÍSTICA - ADMINISTRACIÓN PÚBLICA
+   Estilos personalizados para el sitio Quarto
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@300;400;600&family=Source+Code+Pro:wght@400;500&display=swap');
+
+/* ── Variables de color ─────────────────────────────────── */
+:root {
+  --color-primario:    #1a3a5c;   /* azul institucional profundo */
+  --color-secundario:  #2e6da4;   /* azul medio */
+  --color-acento:      #e8a020;   /* dorado/ámbar */
+  --color-fondo:       #f5f7fa;
+  --color-blanco:      #ffffff;
+  --color-texto:       #222831;
+  --color-muted:       #6c757d;
+  --color-borde:       #d0dce8;
+  --color-exito:       #1d7a4f;
+  --radio:             8px;
+  --sombra-sm: 0 2px 8px rgba(26,58,92,.10);
+  --sombra-md: 0 4px 20px rgba(26,58,92,.14);
+}
+
+/* ── Base ───────────────────────────────────────────────── */
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 1.05rem;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+  line-height: 1.75;
+}
+
+/* ── Barra de navegación ────────────────────────────────── */
+.navbar {
+  background: var(--color-primario) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,.25);
+  padding: .6rem 1.5rem;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem !important;
+  color: var(--color-blanco) !important;
+  letter-spacing: .01em;
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 600;
+  font-size: .9rem;
+  color: rgba(255,255,255,.85) !important;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  padding: .4rem .9rem !important;
+  border-radius: var(--radio);
+  transition: background .2s, color .2s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  background: rgba(232,160,32,.18);
+  color: var(--color-acento) !important;
+}
+
+/* ── Contenido principal ────────────────────────────────── */
+#quarto-content {
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.quarto-title-block {
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 100%);
+  color: var(--color-blanco);
+  border-radius: var(--radio);
+  padding: 2.8rem 2.5rem 2.2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--sombra-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.quarto-title-block::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: rgba(232,160,32,.12);
+  pointer-events: none;
+}
+
+.quarto-title-block .title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-blanco) !important;
+  margin-bottom: .4rem;
+}
+
+.quarto-title-block .subtitle {
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: rgba(255,255,255,.82) !important;
+  margin-bottom: 1rem;
+}
+
+.quarto-title-meta {
+  font-size: .88rem;
+  color: rgba(255,255,255,.7);
+}
+
+/* ── Encabezados ────────────────────────────────────────── */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  border-bottom: 3px solid var(--color-acento);
+  padding-bottom: .4rem;
+  margin-top: 2rem;
+  margin-bottom: 1.2rem;
+}
+
+h2 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+  margin-top: 1.8rem;
+  margin-bottom: .8rem;
+  padding-left: .8rem;
+  border-left: 4px solid var(--color-acento);
+}
+
+h3 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-primario);
+  margin-top: 1.4rem;
+}
+
+/* ── Tablas ─────────────────────────────────────────────── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .93rem;
+  margin: 1.5rem 0 2rem;
+  box-shadow: var(--sombra-sm);
+  border-radius: var(--radio);
+  overflow: hidden;
+}
+
+thead tr {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+thead th {
+  padding: .75rem 1rem;
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  text-align: left;
+  border: none;
+}
+
+tbody tr {
+  background: var(--color-blanco);
+  transition: background .15s;
+}
+
+tbody tr:nth-child(even) {
+  background: #eef3f9;
+}
+
+tbody tr:hover {
+  background: #dce9f5;
+}
+
+tbody td {
+  padding: .65rem 1rem;
+  border-bottom: 1px solid var(--color-borde);
+  vertical-align: top;
+}
+
+/* ── Tarjetas de concepto ───────────────────────────────── */
+.concepto-card {
+  background: var(--color-blanco);
+  border-left: 5px solid var(--color-secundario);
+  border-radius: 0 var(--radio) var(--radio) 0;
+  padding: 1.1rem 1.4rem;
+  margin: 1.1rem 0;
+  box-shadow: var(--sombra-sm);
+  transition: box-shadow .2s;
+}
+
+.concepto-card:hover {
+  box-shadow: var(--sombra-md);
+}
+
+.concepto-card strong {
+  color: var(--color-primario);
+  display: block;
+  font-size: 1rem;
+  margin-bottom: .3rem;
+}
+
+.concepto-card .ejemplo {
+  font-size: .92rem;
+  background: #f0f6ff;
+  border-radius: var(--radio);
+  padding: .55rem .9rem;
+  margin-top: .5rem;
+  border-left: 3px solid var(--color-acento);
+  color: var(--color-texto);
+}
+
+/* ── Cajas de ejemplo / destacado ──────────────────────── */
+.callout-tip,
+.callout-note,
+.callout-important {
+  border-radius: var(--radio) !important;
+  box-shadow: var(--sombra-sm) !important;
+}
+
+blockquote {
+  border-left: 4px solid var(--color-acento);
+  background: #fffbf0;
+  padding: .8rem 1.2rem;
+  border-radius: 0 var(--radio) var(--radio) 0;
+  font-style: italic;
+  color: #4a4a4a;
+  margin: 1.2rem 0;
+}
+
+/* ── TOC lateral ────────────────────────────────────────── */
+#TOC {
+  font-size: .88rem;
+  background: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 1rem;
+  box-shadow: var(--sombra-sm);
+}
+
+#TOC .nav-link {
+  color: var(--color-texto) !important;
+  padding: .25rem .4rem;
+  border-radius: 4px;
+  transition: background .15s;
+}
+
+#TOC .nav-link:hover,
+#TOC .nav-link.active {
+  background: #dce9f5;
+  color: var(--color-primario) !important;
+}
+
+/* ── Portada / Hero ─────────────────────────────────────── */
+.portada-hero {
+  background: linear-gradient(140deg, var(--color-primario) 0%, #0f2a45 55%, #1a4a7a 100%);
+  color: var(--color-blanco);
+  border-radius: var(--radio);
+  padding: 3.5rem 3rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--sombra-md);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.portada-hero::after {
+  content: '∑';
+  position: absolute;
+  bottom: -20px; right: 20px;
+  font-size: 10rem;
+  color: rgba(255,255,255,.04);
+  font-family: 'Playfair Display', serif;
+  pointer-events: none;
+}
+
+.portada-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: var(--color-blanco) !important;
+  border: none;
+  padding: 0;
+  margin-bottom: .5rem;
+}
+
+.portada-hero .subtitulo {
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: rgba(255,255,255,.78);
+  margin-bottom: 1.8rem;
+}
+
+.portada-meta {
+  display: inline-block;
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: var(--radio);
+  padding: 1rem 1.8rem;
+  margin-top: 1rem;
+  text-align: left;
+  font-size: .92rem;
+  line-height: 2;
+}
+
+.portada-meta strong {
+  color: var(--color-acento);
+}
+
+/* ── Tarjetas de navegación en la portada ───────────────── */
+.nav-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.1rem;
+  margin: 2rem 0;
+}
+
+.nav-card {
+  background: var(--color-blanco);
+  border-radius: var(--radio);
+  padding: 1.3rem 1.2rem;
+  text-decoration: none !important;
+  color: var(--color-texto) !important;
+  box-shadow: var(--sombra-sm);
+  border-top: 4px solid var(--color-secundario);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  display: block;
+}
+
+.nav-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-md);
+  border-top-color: var(--color-acento);
+}
+
+.nav-card .icon {
+  font-size: 1.8rem;
+  margin-bottom: .5rem;
+  display: block;
+}
+
+.nav-card strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--color-primario);
+  margin-bottom: .25rem;
+}
+
+.nav-card span {
+  font-size: .85rem;
+  color: var(--color-muted);
+}
+
+/* ── Línea de tiempo ────────────────────────────────────── */
+.timeline-table thead tr {
+  background: var(--color-primario);
+}
+
+/* ── Código ─────────────────────────────────────────────── */
+code {
+  font-family: 'Source Code Pro', monospace;
+  font-size: .88rem;
+  background: #eef3f9;
+  padding: .1em .4em;
+  border-radius: 4px;
+  color: var(--color-primario);
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* ── Footer / separador ─────────────────────────────────── */
+hr {
+  border: none;
+  border-top: 2px solid var(--color-borde);
+  margin: 2.2rem 0;
+}
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .portada-hero {
+    padding: 2.2rem 1.5rem;
+  }
+  .portada-hero h1 {
+    font-size: 1.65rem;
+  }
+  .nav-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  h1 { font-size: 1.55rem; }
+  h2 { font-size: 1.15rem; }
+}

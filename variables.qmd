@@ -1,0 +1,93 @@
+---
+title: "Variables Estadísticas"
+subtitle: "Clasificación, escalas de medición y aplicaciones en la Administración Pública"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+# Variables Estadísticas
+
+------------------------------------------------------------------------
+
+## Concepto de Variable
+
+Una **variable estadística** es cualquier característica, atributo o propiedad de los elementos de una población o muestra que puede tomar diferentes valores entre los individuos observados.
+
+> **Ejemplo:** Al estudiar a los servidores públicos de una alcaldía, *edad*, *nivel educativo*, *salario mensual* y *tipo de contrato* son variables, porque cada funcionario puede tener un valor distinto en cada una de ellas.
+
+------------------------------------------------------------------------
+
+## Clasificación de las Variables
+
+### Según su Naturaleza
+
+Las variables se dividen en dos grandes grupos:
+
+#### Variables Cualitativas (Categóricas)
+
+Expresan **categorías o atributos** que no se pueden cuantificar directamente:
+
+- **Nominales**: Las categorías no tienen ningún orden natural entre sí.
+  - *Ejemplos:* sexo, tipo de contrato, municipio de residencia.
+- **Ordinales**: Las categorías sí tienen un **orden lógico**, pero las diferencias entre categorías no son numéricamente medibles.
+  - *Ejemplos:* nivel de satisfacción, nivel educativo.
+
+#### Variables Cuantitativas (Numéricas)
+
+Expresan **cantidades numéricas** y admiten operaciones aritméticas:
+
+- **Discretas**: Solo pueden tomar valores enteros contables.
+  - *Ejemplos:* número de hijos, cantidad de trámites procesados.
+- **Continuas**: Pueden tomar cualquier valor real dentro de un rango.
+  - *Ejemplos:* temperatura, tiempo de atención, monto presupuestado.
+
+------------------------------------------------------------------------
+
+### Escalas de Medición
+
+| Escala | Propiedades | Ejemplo en Administración Pública |
+|:---------------|:---------------|:----------------------------------------|
+| **Nominal** | Categorías sin orden ni distancia | Tipo de entidad pública |
+| **Ordinal** | Categorías con orden, sin distancia definida | Rango del funcionario |
+| **Intervalo** | Distancias iguales, sin cero absoluto | Temperatura en la oficina |
+| **Razón** | Distancias iguales con cero absoluto real | Presupuesto ejecutado en pesos |
+
+------------------------------------------------------------------------
+
+## Tabla de Variables Estadísticas
+
+| Variable | Tipo | Naturaleza | Escala de Medición | Ejemplo en Administración Pública | Justificación |
+|:----------|:---------:|:---------:|:---------:|:-----------------|:----------|
+| Género del funcionario | Cualitativa | Nominal | Nominal | Distribución por sexo en la planta de personal de una gobernación | Las categorías no tienen orden lógico entre sí |
+| Tipo de contrato | Cualitativa | Nominal | Nominal | Vinculación laboral: planta, provisional, contratista | Categorías sin jerarquía natural |
+| Región geográfica | Cualitativa | Nominal | Nominal | Municipio receptor de transferencias del SGP | Identifica categorías sin orden intrínseco |
+| Nivel de satisfacción del ciudadano | Cualitativa | Ordinal | Ordinal | Calificación del servicio: Muy insatisfecho / Insatisfecho / Neutral / Satisfecho / Muy satisfecho | Existe orden ascendente pero la diferencia no es constante |
+| Nivel educativo del funcionario | Cualitativa | Ordinal | Ordinal | Formación académica reportada en el SIGEP | Primaria \< Bachillerato \< Técnico \< Pregrado \< Posgrado |
+| Nivel de riesgo de corrupción | Cualitativa | Ordinal | Ordinal | Calificación MIPG: Bajo / Medio / Alto / Crítico | Las categorías tienen jerarquía pero no distancia cuantificable |
+| Número de trámites procesados | Cuantitativa | Discreta | Razón | Solicitudes atendidas por mes en una Curaduría | Valor entero no negativo con cero absoluto |
+| Número de quejas recibidas | Cuantitativa | Discreta | Razón | PQRS registradas mensualmente | Conteo de eventos enteros con cero real |
+| Edad de los beneficiarios | Cuantitativa | Discreta | Razón | Edad en años de personas inscritas en Colombia Mayor | Se expresa en años completos con cero absoluto |
+| Monto de presupuesto ejecutado | Cuantitativa | Continua | Razón | Recursos girados en millones de pesos en proyectos de inversión | Magnitud continua con cero absoluto |
+| Tiempo de atención al ciudadano | Cuantitativa | Continua | Razón | Minutos desde que el usuario toma turno hasta ser atendido | Tiempo en escala continua con cero real |
+| Cobertura de vacunación | Cuantitativa | Continua | Razón | Porcentaje de niños vacunados por municipio | Valor entre 0% y 100% con cero interpretable |
+| Temperatura de almacenamiento de vacunas | Cuantitativa | Continua | Intervalo | Temperatura (°C) en centros de salud públicos | Las diferencias son iguales pero el cero no representa ausencia |
+
+------------------------------------------------------------------------
+
+## Criterios para Identificar la Escala Correcta
+
+1.  ¿Los valores son **categorías** o **números**?
+    - Categorías → **Cualitativa** (nominal u ordinal)
+    - Números → **Cuantitativa** (discreta o continua)
+2.  Si es cuantitativa: ¿Solo toma **enteros** o cualquier valor real?
+    - Solo enteros → **Discreta**
+    - Cualquier valor → **Continua**
+3.  ¿Existe **orden** entre las categorías?
+    - No → **Nominal**
+    - Sí → ¿Las diferencias son **iguales y medibles**?
+      - No → **Ordinal**
+      - Sí → ¿Existe **cero absoluto** real?
+        - No → **Intervalo**
+        - Sí → **Razón**

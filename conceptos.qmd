@@ -1,0 +1,184 @@
+---
+title: "Conceptos Fundamentales de la Estadística"
+subtitle: "Definiciones clave con ejemplos en la Administración Pública"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+# Conceptos Fundamentales de la Estadística
+
+La estadística se sustenta en un conjunto de conceptos precisos que permiten recolectar, organizar, analizar e interpretar datos de manera rigurosa. A continuación se definen los conceptos esenciales, acompañados de ejemplos contextualizados en la administración pública.
+
+------------------------------------------------------------------------
+
+## Estadística Descriptiva
+
+La **estadística descriptiva** se encarga de recopilar, organizar, resumir y presentar los datos de una forma clara y comprensible, sin extrapolaciones más allá del conjunto observado. Sus principales herramientas son las tablas de frecuencias, medidas de tendencia central (media, mediana, moda), medidas de dispersión (varianza, desviación estándar) y gráficos estadísticos.
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    El Ministerio de Salud calcula el <strong>promedio de días de espera</strong> para una
+    cita médica en hospitales públicos durante el año 2025 y construye un histograma que
+    muestra cómo se distribuye esa espera entre los distintos departamentos del país.
+    También reporta el <strong>porcentaje de citas atendidas dentro de los 5 días</strong>
+    establecidos como meta institucional.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Estadística Inferencial
+
+La **estadística inferencial** permite extraer conclusiones sobre una **población** a partir del estudio de una **muestra** representativa, usando el cálculo de probabilidades para cuantificar la incertidumbre de las estimaciones. Incluye pruebas de hipótesis, intervalos de confianza y modelos de regresión.
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    El Departamento Nacional de Planeación (DNP) encuesta a <strong>3.200 hogares</strong>
+    seleccionados aleatoriamente en todo el país para estimar la tasa nacional de pobreza
+    multidimensional con un intervalo de confianza del 95%. Los resultados se extrapolan
+    a los <strong>13 millones de hogares</strong> colombianos.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Población
+
+La **población** (o universo estadístico) es el conjunto *completo* de elementos, individuos u objetos que comparten una o más características de interés y sobre los cuales se desea obtener información o sacar conclusiones.
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    <em>Todos los servidores públicos</em> vinculados a entidades del orden nacional al
+    31 de diciembre de 2025, registrados en el Sistema de Información y Gestión del Empleo
+    Público (SIGEP): aproximadamente <strong>1.150.000 funcionarios</strong>.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Muestra
+
+La **muestra** es un subconjunto de la población, seleccionado de forma sistemática y representativa, sobre el cual se llevan a cabo las observaciones o mediciones.
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    Para evaluar el clima laboral en las entidades del Estado, la CNSC selecciona
+    <strong>2.500 servidores públicos</strong> mediante muestreo estratificado por nivel
+    jerárquico y entidad. Los resultados se utilizan para caracterizar el bienestar laboral
+    de toda la planta de personal.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Parámetro
+
+Un **parámetro** es un valor numérico que describe una característica de toda la **población**. Los parámetros son valores fijos (aunque generalmente desconocidos) que se representan con letras griegas: μ (media poblacional), σ (desviación estándar poblacional), π (proporción poblacional).
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    El <strong>porcentaje real de hogares colombianos en situación de pobreza
+    monetaria</strong> en 2025, según todos los hogares del país. El DANE estima que fue
+    del <strong>33 %</strong> a nivel nacional.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Estadístico
+
+Un **estadístico** es un valor numérico calculado a partir de los datos de la **muestra**. Es una estimación del parámetro poblacional correspondiente. Se representa con letras latinas: x̄ (media muestral), s (desviación estándar muestral), p̂ (proporción muestral).
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    En la muestra de 3.200 hogares encuestados por el DANE, el
+    <strong>33,2 % reporta ingresos por debajo de la línea de pobreza</strong>. Este valor
+    es el estadístico que <em>estima</em> el parámetro real de pobreza de toda la nación.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Muestreo
+
+El **muestreo** es el proceso sistemático mediante el cual se seleccionan los elementos que conformarán la muestra.
+
+| Tipo de muestreo | Descripción |
+|:----------------------------------------|:-----------------------------|
+| **Aleatorio simple** | Cada elemento tiene la misma probabilidad de ser seleccionado |
+| **Estratificado** | La población se divide en subgrupos y se muestrea en cada uno |
+| **Por conglomerados** | Se seleccionan grupos y luego individuos dentro de ellos |
+| **Sistemático** | Se selecciona cada k-ésimo elemento de la lista poblacional |
+| **No probabilístico** | No garantiza representatividad |
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    La <strong>Encuesta de Convivencia y Seguridad Ciudadana (ECSC)</strong> del DANE
+    utiliza muestreo estratificado polietápico: primero divide el país en estratos por
+    ciudad y zona, luego selecciona manzanas y finalmente hogares dentro de cada manzana,
+    garantizando representatividad en 28 ciudades del país.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Sesgo
+
+El **sesgo** es una distorsión sistemática en los datos o en el proceso de medición que hace que los resultados se alejen consistentemente del valor verdadero.
+
+Principales fuentes de sesgo:
+
+- **Sesgo de selección**: la muestra no es representativa de la población.
+- **Sesgo de respuesta**: los encuestados distorsionan sus respuestas.
+- **Sesgo de no respuesta**: los que no responden difieren de los que sí.
+- **Sesgo de medición**: el instrumento mide inadecuadamente la variable de interés.
+
+```{=html}
+<div class="concepto-card">
+  <div class="ejemplo">
+    📌 <strong>Ejemplo en Administración Pública:</strong><br>
+    Una alcaldía aplica una encuesta de satisfacción ciudadana <strong>solo a usuarios que
+    asistieron presencialmente</strong> a las instalaciones. Este diseño excluye
+    sistemáticamente a personas mayores, con discapacidad o en zonas rurales, generando un
+    <strong>sesgo de selección</strong> que sobreestima la satisfacción real.
+  </div>
+</div>
+```
+
+------------------------------------------------------------------------
+
+## Resumen de Conceptos
+
+| Concepto                | Definición breve                           | Símbolo |
+|:-------------------|:---------------------------------|:----------------:|
+| Estadística descriptiva | Resume y presenta datos observados         |    —    |
+| Estadística inferencial | Generaliza de la muestra a la población    |    —    |
+| Población               | Conjunto total de elementos de interés     |    N    |
+| Muestra                 | Subconjunto representativo de la población |    n    |
+| Parámetro               | Característica numérica de la población    | μ, σ, π |
+| Estadístico             | Característica numérica de la muestra      | x̄, s, p̂ |
+| Muestreo                | Proceso de selección de la muestra         |    —    |
+| Sesgo                   | Distorsión sistemática en los resultados   |    —    |
